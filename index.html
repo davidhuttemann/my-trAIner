@@ -3,14 +3,102 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MyTrainer — an AI coach that adapts to your week</title>
-  <meta name="description" content="MyTrainer builds a training program around your goals, schedule, equipment and injuries — and changes it when your week does." />
+  <title>MyTrainer — AI personal trainer app and adaptive workout planner</title>
+  <meta name="description" content="MyTrainer is a coming-soon AI personal trainer app for iOS that creates adaptive workout plans, tracks workouts offline and helps people train on their own." />
 
   <!-- DM Serif Display is the app's display face; using it here makes the site
        and the product read as one thing rather than two. -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is MyTrainer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MyTrainer is a coming-soon AI personal trainer app and AI workout planner for iOS. It creates a personalized workout plan around your goals, schedule, equipment and constraints, then helps you log and adapt training over time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is MyTrainer for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MyTrainer is for people training on their own who want clear coaching without hiring a trainer or using trainer-management software built for coaches. It is designed for individual lifters, runners and gym-goers who need structure that fits real life."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does an AI personal trainer work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MyTrainer asks about your goal, experience, weekly availability, equipment, injuries and current program. The AI fitness coach drafts a plan from that context, explains exercises and can suggest changes when your week changes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can MyTrainer adapt my workout plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. MyTrainer is built as an adaptive fitness coach: you can ask it to move sessions, work around travel, adjust volume or keep the shape of an existing program, with changes reviewed by you before they are saved."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does MyTrainer work offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. MyTrainer is designed as an offline workout tracker for planned sessions and workout logging on your phone. Your data syncs back to your account when you are online again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does MyTrainer handle privacy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MyTrainer states that it has no ads, does not track you across other apps and does not sell your data. You can delete your account and data from inside the app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can MyTrainer help with injuries?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MyTrainer can take injuries or movement limits into account when shaping a general fitness plan, but it is not a medical device and does not replace a doctor, physiotherapist or qualified professional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use MyTrainer with an existing workout program?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. If you already follow a program such as push/pull/legs, 5x5 or a coach-written plan, you can tell MyTrainer during setup so it can import or adapt the existing workout program instead of starting from scratch."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MyTrainer",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "iOS",
+  "description": "A coming-soon AI personal trainer app for adaptive workout planning, offline workout logging and progress tracking.",
+  "url": "https://getmytrainer.com/",
+  "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/PreOrder",
+    "description": "Pre-launch app; pricing has not been announced."
+  }
+}
+  </script>
 
   <style>
     /* Palette lifted verbatim from the app's theme.ts, including both themes —
@@ -127,6 +215,17 @@
     .card h3 { font-size: 1.02rem; margin-bottom: .45rem; letter-spacing: -.01em; }
     .card p { font-size: .95rem; color: var(--ink-soft); }
 
+    .answer-list { display: grid; gap: 1rem; }
+    .answer-block { max-width: 42rem; }
+    .answer-block + .answer-block { padding-top: 1rem; border-top: 1px solid var(--line); }
+    .answer-block h3 { font-size: 1.04rem; margin-bottom: .35rem; letter-spacing: -.01em; }
+    .answer-block p { color: var(--ink-soft); font-size: .97rem; }
+    .cta-link {
+      margin-top: 1.25rem; display: inline-flex; align-items: center;
+      color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent);
+    }
+    .cta-link:hover, .cta-link:focus-visible { color: var(--accent); }
+
     /* Steps — numbered because the order is real: each step needs the one before. */
     .steps { display: grid; gap: 1.75rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
     .step-num {
@@ -171,7 +270,7 @@
     <div class="nav-inner">
       <div class="wordmark">MyTr<span>AI</span>ner</div>
       <ul class="nav-links">
-        <li><a href="#what">What it does</a></li>
+        <li><a href="#features">Features</a></li>
         <li><a href="#how">How it works</a></li>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>
@@ -179,37 +278,40 @@
   </nav>
 
   <header class="hero wrap">
-    <p class="eyebrow">AI personal training</p>
+    <p class="eyebrow">AI personal trainer app</p>
     <h1>A training plan that survives contact with your actual week.</h1>
     <p class="lede">
-      MyTrainer writes a program around your goal, your schedule, the equipment you can
-      reach and the injuries you're working around — then changes it when something comes up.
+      MyTrainer is a coming-soon AI workout planner for iOS. It writes a personalized
+      workout plan around your goal, schedule, equipment and injuries — then adapts it
+      when life changes.
     </p>
     <p class="hero-note"><span class="dot"></span> In development · coming to the App Store</p>
+    <a class="cta-link" href="mailto:mytrainer.privacy@gmail.com?subject=MyTrainer%20launch%20updates">Get launch updates</a>
   </header>
 
-  <section id="what" class="wrap">
-    <p class="section-label">What it does</p>
+  <section id="features" class="wrap">
+    <p class="section-label">Features</p>
     <h2>Built around your constraints, not a template</h2>
     <p class="section-sub">
-      Most plans assume an ideal week. This one is written from what you actually told it,
-      and rewritten when that changes.
+      Most plans assume an ideal week. MyTrainer is an adaptive fitness coach and
+      personalized workout plan app for people training on their own — not a
+      trainer-management platform built for coaches.
     </p>
 
     <div class="grid">
       <div class="card">
-        <h3>Talk to your coach</h3>
+        <h3>Chat with your AI fitness coach</h3>
         <p>
           Ask for a change in plain language — move a session, work around a busy week,
-          shift your rest days. The coach proposes the change and you approve it before
-          anything moves.
+          shift your rest days. Your AI fitness coach proposes the change and you approve
+          it before anything moves.
         </p>
       </div>
       <div class="card">
-        <h3>Progress you can see</h3>
+        <h3>Workout logging and progress tracking</h3>
         <p>
-          Log every set — weight, reps, distance, duration — and see your history and
-          consistency without doing arithmetic.
+          Log every set — weight, reps, distance, duration — and see your history,
+          trends and consistency without doing arithmetic.
         </p>
       </div>
       <div class="card">
@@ -227,18 +329,44 @@
         </p>
       </div>
       <div class="card">
-        <h3>Works without signal</h3>
+        <h3>Offline workout plan and logging</h3>
         <p>
-          Your program and logs live on your phone, so a dead spot in the gym doesn't
-          matter. Everything syncs to your account when you're back online.
+          Your workout plan and logs live on your phone, so a dead spot in the gym doesn't
+          matter. This offline workout tracker syncs to your account when you're back online.
         </p>
       </div>
       <div class="card">
-        <h3>Bring your old program</h3>
+        <h3>Import or adapt your existing workout program</h3>
         <p>
-          Already running push/pull/legs or a 5×5? Say so during setup and your new plan
-          keeps that shape instead of starting from scratch.
+          Already running push/pull/legs, 5×5 or a coach-written plan? Say so during setup
+          and MyTrainer can keep that shape instead of starting from scratch.
         </p>
+      </div>
+    </div>
+  </section>
+  <section id="answers" class="wrap">
+    <p class="section-label">Quick answers</p>
+    <h2>What MyTrainer is for</h2>
+    <div class="answer-list">
+      <div class="answer-block">
+        <h3>What is MyTrainer?</h3>
+        <p>MyTrainer is a coming-soon AI personal trainer app for iOS: an AI workout planner, coach chat and offline workout tracker in one quiet, minimal product.</p>
+      </div>
+      <div class="answer-block">
+        <h3>Who is MyTrainer for?</h3>
+        <p>It is for people training on their own who want a clear plan without hiring a trainer or using software made for trainers to manage clients.</p>
+      </div>
+      <div class="answer-block">
+        <h3>How does an AI personal trainer work?</h3>
+        <p>You answer a few questions about your goal, experience, schedule, equipment, injuries and current program. MyTrainer uses that context to draft a plan, explain sessions and suggest changes.</p>
+      </div>
+      <div class="answer-block">
+        <h3>Can MyTrainer adapt my workout plan?</h3>
+        <p>Yes. Ask it to move a day, reduce volume, work around travel or keep the shape of an existing routine. You review changes before they are saved.</p>
+      </div>
+      <div class="answer-block">
+        <h3>Does MyTrainer work offline?</h3>
+        <p>Yes. Planned sessions and workout logs stay available on your phone, then sync when your connection returns.</p>
       </div>
     </div>
   </section>
@@ -250,12 +378,12 @@
       <div class="step">
         <div class="step-num">1</div>
         <h3>Answer a few questions</h3>
-        <p>Goal, experience, how many days you have, what equipment, what hurts. Two minutes.</p>
+        <p>Goal, experience, how many days you have, what equipment, what hurts and whether you already follow a program. Two minutes.</p>
       </div>
       <div class="step">
         <div class="step-num">2</div>
         <h3>Get your program</h3>
-        <p>A full weekly plan, written around those answers — reviewed by you before it's saved.</p>
+        <p>A full weekly plan from an AI workout planner, written around those answers — reviewed by you before it's saved.</p>
       </div>
       <div class="step">
         <div class="step-num">3</div>
@@ -281,6 +409,7 @@
       <li>No ads, no analytics, no tracking you across other apps.</li>
       <li>Your data isn't sold. You can delete your account and everything in it from inside the app.</li>
       <li>Coaching replies are generated by AI. They're useful, and they can be wrong.</li>
+      <li>Built for individuals training themselves — not for coaches managing a roster of clients.</li>
     </ul>
   </section>
 
