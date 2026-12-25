@@ -1,96 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MyTrainer — AI personal trainer app and adaptive workout planner</title>
-  <meta name="description" content="MyTrainer is a coming-soon AI personal trainer app for iOS that creates adaptive workout plans, tracks workouts offline and helps people train on their own." />
-
-  <!-- DM Serif Display is the app's display face; using it here makes the site
-       and the product read as one thing rather than two. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet" />
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is MyTrainer?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MyTrainer is a coming-soon AI personal trainer app and AI workout planner for iOS. It creates a personalized workout plan around your goals, schedule, equipment and constraints, then helps you log and adapt training over time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who is MyTrainer for?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MyTrainer is for people training on their own who want clear coaching without hiring a trainer or using trainer-management software built for coaches. It is designed for individual lifters, runners and gym-goers who need structure that fits real life."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does an AI personal trainer work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MyTrainer asks about your goal, experience, weekly availability, equipment, injuries and current program. The AI fitness coach drafts a plan from that context, explains exercises and can suggest changes when your week changes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can MyTrainer adapt my workout plan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. MyTrainer is built as an adaptive fitness coach: you can ask it to move sessions, work around travel, adjust volume or keep the shape of an existing program, with changes reviewed by you before they are saved."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does MyTrainer work offline?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. MyTrainer is designed as an offline workout tracker for planned sessions and workout logging on your phone. Your data syncs back to your account when you are online again."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does MyTrainer handle privacy?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MyTrainer states that it has no ads, does not track you across other apps and does not sell your data. You can delete your account and data from inside the app."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can MyTrainer help with injuries?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MyTrainer can take injuries or movement limits into account when shaping a general fitness plan, but it is not a medical device and does not replace a doctor, physiotherapist or qualified professional."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I use MyTrainer with an existing workout program?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. If you already follow a program such as push/pull/legs, 5x5 or a coach-written plan, you can tell MyTrainer during setup so it can import or adapt the existing workout program instead of starting from scratch."
-      }
-    }
-  ]
-}
-  </script>
-  <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyTrainer — AI personal trainer app and adaptive workout planner</title>
+<meta name="description" content="MyTrainer is a coming-soon AI personal trainer app for iPhone. A trainer in your field writes your workout plan, changes it when your week changes, and you log every set.">
+<link rel="canonical" href="https://getmytrainer.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MyTrainer">
+<meta property="og:title" content="MyTrainer — AI personal trainer app and adaptive workout planner">
+<meta property="og:description" content="MyTrainer is a coming-soon AI personal trainer app for iPhone. A trainer in your field writes your workout plan, changes it when your week changes, and you log every set.">
+<meta property="og:url" content="https://getmytrainer.com/">
+<meta property="og:image" content="https://getmytrainer.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon-64.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preload" href="assets/fonts/DMSerifDisplay_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/Manrope_500Medium.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.className = "js"; setTimeout(function () { if (!window.MYTRAINER_READY) document.documentElement.className = ""; }, 3000);</script>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "MyTrainer",
   "applicationCategory": "HealthApplication",
   "operatingSystem": "iOS",
-  "description": "A coming-soon AI personal trainer app for adaptive workout planning, offline workout logging and progress tracking.",
+  "description": "A coming-soon AI personal trainer app for adaptive workout planning, workout logging and progress tracking.",
   "url": "https://getmytrainer.com/",
   "offers": {
     "@type": "Offer",
@@ -98,336 +34,148 @@
     "description": "Pre-launch app; pricing has not been announced."
   }
 }
-  </script>
-
-  <style>
-    /* Palette lifted verbatim from the app's theme.ts, including both themes —
-       the site follows the visitor's system setting exactly as the app does. */
-    :root {
-      --canvas:      #F6F1E8;
-      --surface:     #FDFBF7;
-      --sunken:      #EFE8DB;
-      --ink:         #1B1917;
-      --ink-soft:    #6B6157;
-      --ink-faint:   #A99E8D;
-      --line:        #E6DECF;
-      --accent:      #9A6E43;
-      --accent-soft: #EFE3D2;
-
-      --display: "DM Serif Display", "Iowan Old Style", Palatino, Georgia, serif;
-      --body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
-
-      --measure: 62rem;
-      --radius: 12px;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --canvas:      #17130E;
-        --surface:     #201B15;
-        --sunken:      #120F0B;
-        --ink:         #F2ECDF;
-        --ink-soft:    #A99D8B;
-        --ink-faint:   #6D6353;
-        --line:        #2E2820;
-        --accent:      #C79A63;
-        --accent-soft: #2A2318;
-      }
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--canvas);
-      color: var(--ink);
-      font-family: var(--body);
-      font-size: 17px;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .wrap { max-width: var(--measure); margin: 0 auto; padding: 0 1.5rem; }
-
-    /* ── Nav ──────────────────────────────────────────────────────────────── */
-    nav {
-      position: sticky; top: 0; z-index: 10;
-      background: color-mix(in srgb, var(--canvas) 88%, transparent);
-      backdrop-filter: saturate(150%) blur(12px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav-inner {
-      max-width: var(--measure); margin: 0 auto; padding: 0.9rem 1.5rem;
-      display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
-    }
-    .wordmark { font-family: var(--display); font-size: 1.35rem; letter-spacing: .01em; }
-    .wordmark span { color: var(--accent); }
-    .nav-links { display: flex; gap: 1.5rem; list-style: none; font-size: .95rem; }
-    .nav-links a { color: var(--ink-soft); text-decoration: none; }
-    .nav-links a:hover, .nav-links a:focus-visible { color: var(--ink); }
-    @media (max-width: 34rem) { .nav-links { display: none; } }
-
-    /* ── Hero ─────────────────────────────────────────────────────────────── */
-    .hero { padding: 6rem 0 4.5rem; }
-    .eyebrow {
-      font-family: var(--mono); font-size: .74rem; letter-spacing: .16em;
-      text-transform: uppercase; color: var(--accent); margin-bottom: 1.25rem;
-    }
-    h1 {
-      font-family: var(--display); font-weight: 400;
-      font-size: clamp(2.4rem, 6.5vw, 4rem); line-height: 1.08;
-      letter-spacing: -0.015em; text-wrap: balance; margin-bottom: 1.25rem;
-    }
-    .lede { font-size: 1.15rem; color: var(--ink-soft); max-width: 34rem; }
-    .hero-note {
-      margin-top: 2rem; display: inline-flex; align-items: center; gap: .6rem;
-      font-size: .93rem; color: var(--ink-soft);
-      background: var(--surface); border: 1px solid var(--line);
-      border-radius: 999px; padding: .55rem 1.1rem;
-    }
-    .dot {
-      width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex: none;
-    }
-
-    /* ── Sections ─────────────────────────────────────────────────────────── */
-    section { padding: 4.5rem 0; border-top: 1px solid var(--line); }
-    .section-label {
-      font-family: var(--mono); font-size: .72rem; letter-spacing: .14em;
-      text-transform: uppercase; color: var(--ink-faint); margin-bottom: .9rem;
-    }
-    h2 {
-      font-family: var(--display); font-weight: 400;
-      font-size: clamp(1.7rem, 4vw, 2.3rem); line-height: 1.2;
-      letter-spacing: -0.01em; margin-bottom: .75rem; text-wrap: balance;
-    }
-    .section-sub { color: var(--ink-soft); max-width: 36rem; margin-bottom: 2.5rem; }
-
-    .grid {
-      display: grid; gap: 1rem;
-      grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-    }
-    .card {
-      background: var(--surface); border: 1px solid var(--line);
-      border-radius: var(--radius); padding: 1.4rem 1.5rem;
-    }
-    .card h3 { font-size: 1.02rem; margin-bottom: .45rem; letter-spacing: -.01em; }
-    .card p { font-size: .95rem; color: var(--ink-soft); }
-
-    .answer-list { display: grid; gap: 1rem; }
-    .answer-block { max-width: 42rem; }
-    .answer-block + .answer-block { padding-top: 1rem; border-top: 1px solid var(--line); }
-    .answer-block h3 { font-size: 1.04rem; margin-bottom: .35rem; letter-spacing: -.01em; }
-    .answer-block p { color: var(--ink-soft); font-size: .97rem; }
-    .cta-link {
-      margin-top: 1.25rem; display: inline-flex; align-items: center;
-      color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent);
-    }
-    .cta-link:hover, .cta-link:focus-visible { color: var(--accent); }
-
-    /* Steps — numbered because the order is real: each step needs the one before. */
-    .steps { display: grid; gap: 1.75rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
-    .step-num {
-      font-family: var(--display); font-size: 1.6rem; color: var(--accent);
-      line-height: 1; margin-bottom: .5rem;
-    }
-    .step h3 { font-size: 1rem; margin-bottom: .35rem; }
-    .step p { font-size: .95rem; color: var(--ink-soft); }
-
-    .plain-list { list-style: none; display: grid; gap: .8rem; max-width: 38rem; }
-    .plain-list li {
-      display: flex; gap: .8rem; align-items: baseline;
-      font-size: .97rem; color: var(--ink-soft);
-    }
-    .plain-list li::before {
-      content: "—"; color: var(--accent); flex: none;
-    }
-
-    /* ── Footer ───────────────────────────────────────────────────────────── */
-    footer {
-      border-top: 1px solid var(--line); padding: 3rem 0 4rem;
-      color: var(--ink-faint); font-size: .9rem;
-    }
-    .footer-row {
-      display: flex; flex-wrap: wrap; gap: 1.25rem;
-      align-items: center; justify-content: space-between; margin-bottom: 1.5rem;
-    }
-    .footer-links { display: flex; gap: 1.25rem; }
-    footer a { color: var(--ink-soft); text-decoration: none; }
-    footer a:hover, footer a:focus-visible { color: var(--ink); text-decoration: underline; }
-    .disclaimer { max-width: 42rem; line-height: 1.6; }
-
-    a:focus-visible, button:focus-visible {
-      outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px;
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/icon-64.png" alt="" width="34" height="34">MyTrainer</a>
+<nav class="nav" aria-label="Main">
+<a href="trainers.html">Trainers</a>
+<a href="trainers.html#how">How it works</a>
+<a href="questions.html">Questions</a>
+<a class="button" href="#join">Join the waitlist</a>
+</nav>
+</div>
+</header>
 
-  <nav>
-    <div class="nav-inner">
-      <div class="wordmark">MyTr<span>AI</span>ner</div>
-      <ul class="nav-links">
-        <li><a href="#features">Features</a></li>
-        <li><a href="#how">How it works</a></li>
-        <li><a href="privacy.html">Privacy</a></li>
-      </ul>
-    </div>
-  </nav>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<div class="words">
+<p class="label">AI personal trainer for iPhone</p>
+<h1 class="display">Your plan, written for you. Rewritten when your week changes.</h1>
+<p class="lede">Answer a few questions. A trainer in your field writes the plan, and changes it when you ask.</p>
+<div class="join">
+<form novalidate>
+<label class="sr" for="email-1">Email address</label>
+<input id="email-1" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Email address" required>
+<input class="trap" name="company" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="button" type="submit">Join the waitlist</button>
+</form>
+<p class="note" role="status">Coming to the App Store for iPhone. One email, on the day it opens.</p>
+</div>
+</div>
+<div class="phones reveal">
+<div class="phone floaty"><div class="screen"><img src="assets/img/screen-program.png" alt="The app's day page: Push day, with a set of bench press being logged" width="780" height="1500"></div></div>
+<div class="phone floaty late"><div class="screen"><img src="assets/img/screen-chat.png" alt="The app's chat: a trainer proposing a heavy leg day on Thursday, with Accept and Not now buttons" width="780" height="1120"></div></div>
+</div>
+</div>
+</section>
 
-  <header class="hero wrap">
-    <p class="eyebrow">AI personal trainer app</p>
-    <h1>A training plan that survives contact with your actual week.</h1>
-    <p class="lede">
-      MyTrainer is a coming-soon AI workout planner for iOS. It writes a personalized
-      workout plan around your goal, schedule, equipment and injuries — then adapts it
-      when life changes.
-    </p>
-    <p class="hero-note"><span class="dot"></span> In development · coming to the App Store</p>
-    <a class="cta-link" href="mailto:mytrainer.privacy@gmail.com?subject=MyTrainer%20launch%20updates">Get launch updates</a>
-  </header>
+<section class="figures" aria-label="In figures">
+<ul class="wrap" data-stagger>
+<li class="reveal"><b>11</b><span>AI trainers, each with a field of their own</span></li>
+<li class="reveal"><b>2 weeks</b><span>planned at a time, the next written as you train</span></li>
+<li class="reveal"><b>1–10</b><span>how hard each set felt, logged beside weight and reps</span></li>
+</ul>
+</section>
 
-  <section id="features" class="wrap">
-    <p class="section-label">Features</p>
-    <h2>Built around your constraints, not a template</h2>
-    <p class="section-sub">
-      Most plans assume an ideal week. MyTrainer is an adaptive fitness coach and
-      personalized workout plan app for people training on their own — not a
-      trainer-management platform built for coaches.
-    </p>
+<section class="section" id="app">
+<div class="wrap rows">
+<div class="row">
+<div class="words stack reveal">
+<p class="label">Log</p>
+<h2 class="title">Open the day. Log the set.</h2>
+<p class="text">Exercises are rows. Tap one and enter weight, reps and how hard it felt. Warm-up, cool-down and the exercise guide stay one tap away.</p>
+</div>
+<div class="show reveal"><div class="phone large"><div class="screen"><img src="assets/img/screen-program.png" alt="The day page with a bench press set being logged" width="780" height="1500" loading="lazy"></div></div></div>
+</div>
+<div class="row flip">
+<div class="words stack reveal">
+<p class="label">Ask</p>
+<h2 class="title">Ask for a change. Accept it.</h2>
+<p class="text">Travelling, short on time, a sore knee. Tell your trainer and the new week comes back in a box: Accept, or Not now.</p>
+</div>
+<div class="show reveal"><div class="phone large"><div class="screen"><img src="assets/img/screen-chat.png" alt="A proposed change in the chat with Accept and Not now buttons" width="780" height="1120" loading="lazy"></div></div></div>
+</div>
+<div class="row">
+<div class="words stack reveal">
+<p class="label">Grow</p>
+<h2 class="title">A tree that grows as you train.</h2>
+<p class="text">Every finished session adds to it. Its sky follows your daylight and its leaves follow your seasons.</p>
+</div>
+<div class="show reveal"><div class="growing">
+<img src="assets/img/grow-1.jpg" alt="A tree growing from a sprout to a full crown in fruit, a robin with it at every size" width="900" height="918" loading="lazy">
+<img src="assets/img/grow-2.jpg" alt="" loading="lazy">
+<img src="assets/img/grow-3.jpg" alt="" loading="lazy">
+<img src="assets/img/grow-4.jpg" alt="" loading="lazy">
+<img src="assets/img/grow-5.jpg" alt="" loading="lazy">
+</div></div>
+</div>
+</div>
+</section>
 
-    <div class="grid">
-      <div class="card">
-        <h3>Chat with your AI fitness coach</h3>
-        <p>
-          Ask for a change in plain language — move a session, work around a busy week,
-          shift your rest days. Your AI fitness coach proposes the change and you approve
-          it before anything moves.
-        </p>
-      </div>
-      <div class="card">
-        <h3>Workout logging and progress tracking</h3>
-        <p>
-          Log every set — weight, reps, distance, duration — and see your history,
-          trends and consistency without doing arithmetic.
-        </p>
-      </div>
-      <div class="card">
-        <h3>Injuries and equipment</h3>
-        <p>
-          Tell it what hurts and what you have access to. Those constraints shape the
-          program from the first day, not as an afterthought.
-        </p>
-      </div>
-      <div class="card">
-        <h3>Form guides</h3>
-        <p>
-          Setup, execution and the common mistakes for any exercise in your plan,
-          written for the goal you're actually training toward.
-        </p>
-      </div>
-      <div class="card">
-        <h3>Offline workout plan and logging</h3>
-        <p>
-          Your workout plan and logs live on your phone, so a dead spot in the gym doesn't
-          matter. This offline workout tracker syncs to your account when you're back online.
-        </p>
-      </div>
-      <div class="card">
-        <h3>Import or adapt your existing workout program</h3>
-        <p>
-          Already running push/pull/legs, 5×5 or a coach-written plan? Say so during setup
-          and MyTrainer can keep that shape instead of starting from scratch.
-        </p>
-      </div>
-    </div>
-  </section>
-  <section id="answers" class="wrap">
-    <p class="section-label">Quick answers</p>
-    <h2>What MyTrainer is for</h2>
-    <div class="answer-list">
-      <div class="answer-block">
-        <h3>What is MyTrainer?</h3>
-        <p>MyTrainer is a coming-soon AI personal trainer app for iOS: an AI workout planner, coach chat and offline workout tracker in one quiet, minimal product.</p>
-      </div>
-      <div class="answer-block">
-        <h3>Who is MyTrainer for?</h3>
-        <p>It is for people training on their own who want a clear plan without hiring a trainer or using software made for trainers to manage clients.</p>
-      </div>
-      <div class="answer-block">
-        <h3>How does an AI personal trainer work?</h3>
-        <p>You answer a few questions about your goal, experience, schedule, equipment, injuries and current program. MyTrainer uses that context to draft a plan, explain sessions and suggest changes.</p>
-      </div>
-      <div class="answer-block">
-        <h3>Can MyTrainer adapt my workout plan?</h3>
-        <p>Yes. Ask it to move a day, reduce volume, work around travel or keep the shape of an existing routine. You review changes before they are saved.</p>
-      </div>
-      <div class="answer-block">
-        <h3>Does MyTrainer work offline?</h3>
-        <p>Yes. Planned sessions and workout logs stay available on your phone, then sync when your connection returns.</p>
-      </div>
-    </div>
-  </section>
+<section class="section ruled" id="trainers">
+<div class="wrap">
+<div class="head stack reveal">
+<p class="label">The trainers</p>
+<h2 class="title">Eleven trainers. One is yours.</h2>
+<p class="text">You are matched from your answers. If your goal changes, you are handed to the trainer whose field it is.</p>
+</div>
+<ul class="roster reveal">
+<li><a href="trainers.html#marcus"><img src="assets/img/bird-marcus.png" alt="" width="488" height="448" loading="lazy"><b>Marcus</b><span>Strength</span></a></li>
+<li><a href="trainers.html#elena"><img src="assets/img/bird-elena.png" alt="" width="488" height="448" loading="lazy"><b>Elena</b><span>Building muscle</span></a></li>
+<li><a href="trainers.html#melina"><img src="assets/img/bird-melina.png" alt="" width="488" height="448" loading="lazy"><b>Melina</b><span>Endurance</span></a></li>
+<li><a href="trainers.html#cody"><img src="assets/img/bird-cody.png" alt="" width="488" height="448" loading="lazy"><b>Cody</b><span>Triathlon</span></a></li>
+<li><a href="trainers.html#sam"><img src="assets/img/bird-sam.png" alt="" width="488" height="448" loading="lazy"><b>Sam</b><span>Fitness and weight loss</span></a></li>
+<li><a href="trainers.html#riley"><img src="assets/img/bird-riley.png" alt="" width="488" height="448" loading="lazy"><b>Riley</b><span>Hybrid training</span></a></li>
+<li><a href="trainers.html#jordan"><img src="assets/img/bird-jordan.png" alt="" width="488" height="448" loading="lazy"><b>Jordan</b><span>Functional fitness</span></a></li>
+<li><a href="trainers.html#kai"><img src="assets/img/bird-kai.png" alt="" width="488" height="448" loading="lazy"><b>Kai</b><span>Bodyweight and kettlebells</span></a></li>
+<li><a href="trainers.html#andre"><img src="assets/img/bird-andre.png" alt="" width="488" height="448" loading="lazy"><b>Andre</b><span>Sport performance</span></a></li>
+<li><a href="trainers.html#laura"><img src="assets/img/bird-laura.png" alt="" width="488" height="448" loading="lazy"><b>Laura</b><span>Flexibility and stretching</span></a></li>
+<li><a href="trainers.html#grace"><img src="assets/img/bird-grace.png" alt="" width="488" height="448" loading="lazy"><b>Grace</b><span>Gentle starts</span></a></li>
+<li aria-hidden="true"></li>
+</ul>
+<p style="margin-top: 40px"><a class="more" href="trainers.html">See how you are matched</a></p>
+</div>
+</section>
 
-  <section id="how" class="wrap">
-    <p class="section-label">How it works</p>
-    <h2>Four steps, then it gets out of your way</h2>
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">1</div>
-        <h3>Answer a few questions</h3>
-        <p>Goal, experience, how many days you have, what equipment, what hurts and whether you already follow a program. Two minutes.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">2</div>
-        <h3>Get your program</h3>
-        <p>A full weekly plan from an AI workout planner, written around those answers — reviewed by you before it's saved.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">3</div>
-        <h3>Train and log</h3>
-        <p>Work the session, log each set as you go. It takes seconds and it's what makes the rest work.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">4</div>
-        <h3>Adjust as life happens</h3>
-        <p>Ask the coach to change the plan when your week changes. You approve every change.</p>
-      </div>
-    </div>
-  </section>
+<section class="dark section" id="join">
+<div class="wrap">
+<h2 class="title reveal">Be told when it opens.</h2>
+<div class="join centre">
+<form novalidate>
+<label class="sr" for="email-1">Email address</label>
+<input id="email-1" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Email address" required>
+<input class="trap" name="company" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="button" type="submit">Join the waitlist</button>
+</form>
+<p class="note" role="status">Coming to the App Store for iPhone. One email, on the day it opens.</p>
+</div>
+</div>
+</section>
+</main>
 
-  <section class="wrap">
-    <p class="section-label">Plainly</p>
-    <h2>What it isn't</h2>
-    <p class="section-sub">
-      Worth being clear about, because plenty of fitness apps aren't.
-    </p>
-    <ul class="plain-list">
-      <li>Not a medical device, and not a substitute for advice from a doctor or physio.</li>
-      <li>No ads, no analytics, no tracking you across other apps.</li>
-      <li>Your data isn't sold. You can delete your account and everything in it from inside the app.</li>
-      <li>Coaching replies are generated by AI. They're useful, and they can be wrong.</li>
-      <li>Built for individuals training themselves — not for coaches managing a roster of clients.</li>
-    </ul>
-  </section>
+<footer class="foot">
+<div class="wrap">
+<div class="links">
+<a class="brand" href="index.html">MyTrainer</a>
+<nav aria-label="Footer">
+<a href="trainers.html">Trainers</a>
+<a href="trainers.html#how">How it works</a>
+<a href="questions.html">Questions</a>
+<a href="support.html">Support</a>
+<a href="privacy.html">Privacy</a>
+</nav>
+</div>
+<p>MyTrainer gives general fitness guidance written by AI trainers. It is not a medical device and does not replace a doctor or a physiotherapist.</p>
+<p>© 2026 MyTrainer</p>
+</div>
+</footer>
 
-  <footer class="wrap">
-    <div class="footer-row">
-      <div class="wordmark">MyTr<span>AI</span>ner</div>
-      <div class="footer-links">
-        <a href="privacy.html">Privacy policy</a>
-        <a href="mailto:mytrainer.privacy@gmail.com">Contact</a>
-      </div>
-    </div>
-    <p class="disclaimer">
-      MyTrainer provides general fitness guidance and is not a medical device. It does not
-      provide medical advice, diagnosis or treatment — consult a qualified professional
-      before starting or changing an exercise program.
-    </p>
-    <p style="margin-top:1rem">© 2026 MyTrainer</p>
-  </footer>
-
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>
