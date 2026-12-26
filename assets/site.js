@@ -30,7 +30,7 @@ window.MYTRAINER_READY = true; // each page shows everything plainly if this nev
 // and lets nobody read one, so the key in config.js opens nothing else.
 (function () {
   var config = window.MYTRAINER || {};
-  var MAIL = "mytrainer.privacy@gmail.com";
+  var MAIL = "support@getmytrainer.com";
 
   document.querySelectorAll(".join").forEach(function (box) {
     var form = box.querySelector("form");
